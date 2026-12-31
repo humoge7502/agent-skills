@@ -54,6 +54,9 @@ status="$(run run --since ' ' --stats "$root/stats.jsonl" --findings "$root/find
 status="$(run run --since $'\t' --stats "$root/stats.jsonl" --findings "$root/findings.jsonl")"
 [[ "$status" == 2 && ! -s "$root/out" ]] && grep -q '^catch-report: cannot read --since' "$root/err" ||
   fail "a tab-only --since exits 2 with no stdout and the unreadable date message (got $status)"
+status="$(run run --since 99999999999d --stats "$root/stats.jsonl" --findings "$root/findings.jsonl")"
+[[ "$status" == 2 && ! -s "$root/out" ]] && grep -Fxq 'catch-report: cannot read --since 99999999999d (use 7d, 12h, 30m or a date)' "$root/err" ||
+  fail "a --since number date cannot read exits 2 with no stdout and the unreadable date message (got $status)"
 for since in 2w '7 days' 3days; do
   status="$(run run --since "$since" --stats "$root/stats.jsonl" --findings "$root/findings.jsonl")"
   [[ "$status" == 2 && ! -s "$root/out" ]] || fail "--since '$since' exits 2 instead of reading another period (got $status)"

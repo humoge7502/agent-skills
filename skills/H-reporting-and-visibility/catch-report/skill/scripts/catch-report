@@ -108,7 +108,9 @@ utc_from_epoch() { # <epoch seconds>
 }
 
 if [[ "$SINCE" =~ ^([0-9]+)([mhd])$ ]]; then
-  cutoff="$(utc_ago "${BASH_REMATCH[1]}" "${BASH_REMATCH[2]}")"
+  cutoff="$(utc_ago "${BASH_REMATCH[1]}" "${BASH_REMATCH[2]}" 2>/dev/null)" || cutoff=""
+  # A number date cannot read is refused like any other unreadable --since value.
+  [[ -n "$cutoff" ]] || { printf 'catch-report: cannot read --since %s (use 7d, 12h, 30m or a date)\n' "$SINCE" >&2; exit 2; }
   # The findings ledger holds local days.
   if (( GNU_DATE )); then cutoff_day="$(date -d "$cutoff UTC" +%F)"; else cutoff_day="$(date -r "$(utc_epoch "$cutoff")" +%F)"; fi
 else
