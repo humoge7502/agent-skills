@@ -22,9 +22,9 @@ npx -y skills add sno-ai/agent-skills --skill <name> -y
 npx skills add sno-ai/agent-skills
 ```
 
-프로젝트 폴더에서 실행하세요. `-g`를 붙이면 모든 프로젝트에 설치됩니다. `cos`와 `pl`은 Sno Station과 함께 설치해야 온전히 갖춰집니다.
+프로젝트 폴더에서 실행하세요. `-g`를 붙이면 모든 프로젝트에 설치됩니다. 독립 실행 플러그인에는 Sno Station 없이 돌아가는 스킬 13개가 들어 있고([목록](#플러그인으로-설치)), 나머지는 대부분 Sno Station 프로그램을 호출합니다.
 
-일부 스킬은 실행할 때 Sno Station 프로그램이 필요합니다. 프로그램까지 모두 설치하려면 에이전트에게 `install sno.ai from GitHub: https://sno.ai/install/skills`라고 말하세요.
+모든 스킬을 프로그램까지 설치하려면 에이전트에게 `install sno.ai from GitHub: https://sno.ai/install/skills`라고 말하세요.
 
 - [`peer-review`](../../skills/J-peer-review-and-audit/peer-review/) — 다른 회사의 AI가 새 세션에서 변경 사항을 검토합니다. 리뷰어는 돌아가며 맡고, 지적이 실제 문제로 확인된 리뷰어가 더 자주 뽑힙니다. 단독으로도 돌아가고, Sno Station이 있으면 할당량부터 확인합니다.
 - [`less-is-more`](../../skills/J-peer-review-and-audit/less-is-more/) — 문제를 푸는 데 필요한 코드만 남기고 불필요한 복잡성을 걷어 냅니다.
@@ -298,7 +298,7 @@ codex plugin add sno-agent-skills@sno-ai
 
 `sno-agent-skills`에는 모든 스킬이 들어 있습니다. 대부분 Sno Station 프로그램을 호출하니 Sno Station도
 같이 설치하세요. Sno Station 없이 돌아가는 스킬 13개만 원한다면 대신
-`sno-agent-skills-standalone@sno-ai`를 설치하세요.
+`sno-agent-skills-standalone@sno-ai`를 설치하세요. 그 13개는 `peer-review`, `less-is-more`, `owner-intent-audit`, `agentic-walkthrough`, `first-principles-review`, `e2e-environment-preflight`, `e2e-red-triage`, `charter`, `shellscript-coder`, `ts-coder`, `python-coder`, `rust-coder`, `test-writer`입니다.
 
 ## 스킬 사용법
 

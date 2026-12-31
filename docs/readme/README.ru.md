@@ -22,9 +22,9 @@ npx -y skills add sno-ai/agent-skills --skill <name> -y
 npx skills add sno-ai/agent-skills
 ```
 
-Запускайте команды в папке проекта или добавьте `-g`, чтобы установить навыки для всех проектов. `cos` и `pl` полностью ставятся только вместе с Sno Station.
+Запускайте команды в папке проекта или добавьте `-g`, чтобы установить навыки для всех проектов. В автономный плагин входят 13 навыков, которые работают без Sno Station ([какие](#как-плагин)); большинство остальных вызывают программы Sno Station.
 
-Некоторым навыкам для работы нужны программы Sno Station. Чтобы установить все навыки вместе с программами, скажите агенту `install sno.ai from GitHub: https://sno.ai/install/skills`.
+Чтобы установить все навыки вместе с программами, скажите агенту `install sno.ai from GitHub: https://sno.ai/install/skills`.
 
 - [`peer-review`](../../skills/J-peer-review-and-audit/peer-review/) — ИИ другого поставщика проверяет ваши изменения в новом сеансе. Ревьюеры чередуются, и чаще выбирают тех, чьи замечания подтверждаются. Работает и сам по себе; с Sno Station сначала проверяется квота.
 - [`less-is-more`](../../skills/J-peer-review-and-audit/less-is-more/) — Оставьте код, который решает задачу, и уберите лишнюю сложность.
@@ -305,7 +305,7 @@ codex plugin add sno-agent-skills@sno-ai
 
 В `sno-agent-skills` входят все навыки; большинство из них вызывают программы Sno Station, так что
 поставьте и её. Если нужны только 13 навыков, которые работают без Sno Station, ставьте вместо этого
-`sno-agent-skills-standalone@sno-ai`.
+`sno-agent-skills-standalone@sno-ai`. Эти 13 навыков: `peer-review`, `less-is-more`, `owner-intent-audit`, `agentic-walkthrough`, `first-principles-review`, `e2e-environment-preflight`, `e2e-red-triage`, `charter`, `shellscript-coder`, `ts-coder`, `python-coder`, `rust-coder` и `test-writer`.
 
 ## Подробнее о навыках
 

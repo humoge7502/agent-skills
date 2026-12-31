@@ -22,9 +22,9 @@ npx -y skills add sno-ai/agent-skills --skill <name> -y
 npx skills add sno-ai/agent-skills
 ```
 
-请在你的项目文件夹里运行；加上 `-g` 就装给所有项目用。`cos` 和 `pl` 要连同 Sno Station 一起装才完整。
+请在你的项目文件夹里运行；加上 `-g` 就装给所有项目用。独立插件收了 13 个不依赖 Sno Station 的技能（[是哪些](#装成插件)）；其余大多数会调用 Sno Station 的程序。
 
-有些技能运行时会用到 Sno Station 的程序。想把所有技能和配套程序一起装好，就对 agent 说 `install sno.ai from GitHub: https://sno.ai/install/skills`。
+想把所有技能和配套程序一起装好，就对 agent 说 `install sno.ai from GitHub: https://sno.ai/install/skills`。
 
 - [`peer-review`](../../skills/J-peer-review-and-audit/peer-review/) — 让另一家厂商的 AI 在新对话里审你的改动。审查者轮着上，谁找出的问题属实，谁就更常被选中。单装就能用；配上 Sno Station，会先看额度再派活。
 - [`less-is-more`](../../skills/J-peer-review-and-audit/less-is-more/) — 留下能解决问题的代码，删掉多余的部分。
@@ -230,7 +230,7 @@ codex plugin marketplace add sno-ai/agent-skills
 codex plugin add sno-agent-skills@sno-ai
 ```
 
-`sno-agent-skills` 包含全部技能；其中大多数会调用 Sno Station 的程序，所以 Sno Station 也得装上。如果只要那 13 个不依赖 Sno Station 的技能，改装 `sno-agent-skills-standalone@sno-ai`。
+`sno-agent-skills` 包含全部技能；其中大多数会调用 Sno Station 的程序，所以 Sno Station 也得装上。如果只要 13 个不依赖 Sno Station 的技能，改装 `sno-agent-skills-standalone@sno-ai`。这 13 个是 `peer-review`、`less-is-more`、`owner-intent-audit`、`agentic-walkthrough`、`first-principles-review`、`e2e-environment-preflight`、`e2e-red-triage`、`charter`、`shellscript-coder`、`ts-coder`、`python-coder`、`rust-coder` 和 `test-writer`。
 
 ## 技能详解
 
