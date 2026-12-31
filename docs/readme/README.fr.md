@@ -22,9 +22,9 @@ Pour les choisir dans une liste, lancez plutôt cette commande. Elle pose quelqu
 npx skills add sno-ai/agent-skills
 ```
 
-Lancez ces commandes dans le dossier de votre projet, ou ajoutez `-g` pour installer dans tous les projets. `cos` et `pl` ne sont complets qu’avec Sno Station.
+Lancez ces commandes dans le dossier de votre projet, ou ajoutez `-g` pour installer dans tous les projets. Le plugin autonome contient 13 skills qui tournent sans Sno Station ([lesquels](#installer-en-plugin)) ; la plupart des autres appellent des programmes de Sno Station.
 
-Certains skills ont besoin des programmes de Sno Station pour fonctionner. Pour tout installer, programmes compris, dites à votre agent `install sno.ai from GitHub: https://sno.ai/install/skills`.
+Pour tout installer, programmes compris, dites à votre agent `install sno.ai from GitHub: https://sno.ai/install/skills`.
 
 - [`peer-review`](../../skills/J-peer-review-and-audit/peer-review/) — Une IA d’un autre fournisseur relit votre modification dans une nouvelle session. Les relecteurs se relaient, et ceux dont les constats se confirment sont choisis plus souvent. Fonctionne seul ; avec Sno Station, le quota est vérifié d’abord.
 - [`less-is-more`](../../skills/J-peer-review-and-audit/less-is-more/) — Gardez le code qui résout le problème et éliminez la complexité inutile.
@@ -313,7 +313,7 @@ codex plugin add sno-agent-skills@sno-ai
 ```
 
 `sno-agent-skills` contient tous les skills ; la plupart appellent des programmes de Sno Station, donc installez aussi Sno Station.
-Pour n'avoir que les 13 skills qui tournent sans Sno Station, installez plutôt `sno-agent-skills-standalone@sno-ai`.
+Pour n'avoir que 13 skills qui tournent sans Sno Station, installez plutôt `sno-agent-skills-standalone@sno-ai`. Ces 13 skills sont `peer-review`, `less-is-more`, `owner-intent-audit`, `agentic-walkthrough`, `first-principles-review`, `e2e-environment-preflight`, `e2e-red-triage`, `charter`, `shellscript-coder`, `ts-coder`, `python-coder`, `rust-coder` et `test-writer`.
 
 ## Les skills en détail
 

@@ -22,9 +22,9 @@ npx -y skills add sno-ai/agent-skills --skill <name> -y
 npx skills add sno-ai/agent-skills
 ```
 
-プロジェクトのフォルダーで実行してください。`-g` を付けると、すべてのプロジェクトで使えるようになります。`cos` と `pl` がすべて揃うのは、Sno Station と一緒に入れた場合だけです。
+プロジェクトのフォルダーで実行してください。`-g` を付けると、すべてのプロジェクトで使えるようになります。単独版プラグインには、Sno Station なしで動くスキルが 13 個入っています（[一覧](#プラグインとして入れる)）。それ以外のほとんどは Sno Station のプログラムを呼び出します。
 
-一部のスキルの実行には Sno Station のプログラムが必要です。プログラムも含めてすべて入れるには、エージェントに `install sno.ai from GitHub: https://sno.ai/install/skills` と伝えてください。
+すべてのスキルをプログラムも含めて入れるには、エージェントに `install sno.ai from GitHub: https://sno.ai/install/skills` と伝えてください。
 
 - [`peer-review`](../../skills/J-peer-review-and-audit/peer-review/) — 別のベンダーの AI が新しいセッションで変更をレビューします。レビュアーは交代制で、指摘が本物だったレビュアーほど多く選ばれます。単体で動きます。Sno Station があれば、先に利用枠を確認します。
 - [`less-is-more`](../../skills/J-peer-review-and-audit/less-is-more/) — 問題の解決に必要なコードを残し、余計な複雑さを取り除きます。
@@ -297,8 +297,8 @@ codex plugin add sno-agent-skills@sno-ai
 ```
 
 `sno-agent-skills` には全スキルが入っています。ほとんどのスキルが Sno Station のプログラムを呼び出すので、
-Sno Station も一緒に入れてください。Sno Station なしで動く 13 個のスキルだけが欲しい場合は、代わりに
-`sno-agent-skills-standalone@sno-ai` を入れてください。
+Sno Station も一緒に入れてください。Sno Station なしで動くスキル 13 個だけが欲しい場合は、代わりに
+`sno-agent-skills-standalone@sno-ai` を入れてください。その 13 個は `peer-review`、`less-is-more`、`owner-intent-audit`、`agentic-walkthrough`、`first-principles-review`、`e2e-environment-preflight`、`e2e-red-triage`、`charter`、`shellscript-coder`、`ts-coder`、`python-coder`、`rust-coder`、`test-writer` です。
 
 ## スキルの使い方
 

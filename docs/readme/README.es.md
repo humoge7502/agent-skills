@@ -22,9 +22,9 @@ Si prefieres elegirlas de una lista, usa este comando. Te hará algunas pregunta
 npx skills add sno-ai/agent-skills
 ```
 
-Ejecuta estos comandos en la carpeta de tu proyecto, o añade `-g` para instalar en todos los proyectos. `cos` y `pl` solo vienen completas con Sno Station.
+Ejecuta estos comandos en la carpeta de tu proyecto, o añade `-g` para instalar en todos los proyectos. El plugin independiente trae 13 skills que funcionan sin Sno Station ([cuáles](#instalar-como-plugin)); la mayoría de las demás llama a programas de Sno Station.
 
-Algunas skills necesitan programas de Sno Station para funcionar. Para instalarlas todas con sus programas, dile a tu agente `install sno.ai from GitHub: https://sno.ai/install/skills`.
+Para instalar todas las skills con sus programas, dile a tu agente `install sno.ai from GitHub: https://sno.ai/install/skills`.
 
 - [`peer-review`](../../skills/J-peer-review-and-audit/peer-review/) — Una IA de otro proveedor revisa tu cambio en una sesión nueva. Los revisores se turnan, y se elige más a menudo a quienes encuentran problemas que resultan reales. Funciona por sí sola; con Sno Station mira antes la cuota.
 - [`less-is-more`](../../skills/J-peer-review-and-audit/less-is-more/) — Conserva el código que resuelve el problema y elimina la complejidad innecesaria.
@@ -312,7 +312,7 @@ codex plugin add sno-agent-skills@sno-ai
 ```
 
 `sno-agent-skills` trae todas las skills; la mayoría llama a programas de Sno Station, así que instala Sno Station también.
-Si solo quieres las 13 skills que funcionan sin Sno Station, instala `sno-agent-skills-standalone@sno-ai` en su lugar.
+Si solo quieres 13 skills que funcionan sin Sno Station, instala `sno-agent-skills-standalone@sno-ai` en su lugar. Esas 13 son `peer-review`, `less-is-more`, `owner-intent-audit`, `agentic-walkthrough`, `first-principles-review`, `e2e-environment-preflight`, `e2e-red-triage`, `charter`, `shellscript-coder`, `ts-coder`, `python-coder`, `rust-coder` y `test-writer`.
 
 ## Las skills en detalle
 
