@@ -22,7 +22,7 @@ To pick from a list instead, run this. It asks a few questions in your terminal:
 npx skills add sno-ai/agent-skills
 ```
 
-Run these in your project folder, or add `-g` to install for every project. 13 of the 40 skills run without Sno Station ([which ones](#install-as-a-plugin)); most of the others call its programs.
+Run these in your project folder, or add `-g` to install for every project. The standalone plugin holds 13 skills that run without Sno Station ([which ones](#install-as-a-plugin)); most of the others call Sno Station programs.
 
 For all skills and their programs, tell your agent `install sno.ai from GitHub: https://sno.ai/install/skills`.
 
@@ -297,7 +297,7 @@ codex plugin add sno-agent-skills@sno-ai
 ```
 
 `sno-agent-skills` holds every skill; most of them call Sno Station programs, so install Sno Station too.
-For only the 13 skills that run without Sno Station, install `sno-agent-skills-standalone@sno-ai` instead. Those 13 are `peer-review`, `less-is-more`, `owner-intent-audit`, `agentic-walkthrough`, `first-principles-review`, `e2e-environment-preflight`, `e2e-red-triage`, `charter`, `shellscript-coder`, `ts-coder`, `python-coder`, `rust-coder` and `test-writer`.
+For just 13 skills that run without Sno Station, install `sno-agent-skills-standalone@sno-ai` instead. Those 13 are `peer-review`, `less-is-more`, `owner-intent-audit`, `agentic-walkthrough`, `first-principles-review`, `e2e-environment-preflight`, `e2e-red-triage`, `charter`, `shellscript-coder`, `ts-coder`, `python-coder`, `rust-coder` and `test-writer`.
 
 ## Skill guides
 
